@@ -1,24 +1,16 @@
 {
-  "updatedAt": "2026-11-28T04:50:03.645Z",
-  "sourceUpdatedAt": "2026-11-28T04:43:36.099Z",
+  "updatedAt": "2026-11-28T13:50:38.153Z",
+  "sourceUpdatedAt": "2026-11-28T13:43:43.678Z",
   "status": "ok",
-  "count": 77,
+  "count": 76,
   "items": [
-    {
-      "date": "2026-11-28",
-      "startTime": "16:00",
-      "endTime": "17:15",
-      "product": "Sauna Gus (BOOST) - Horizon",
-      "gusmester": "Stine Harboe Petersen",
-      "availability": 1
-    },
     {
       "date": "2026-11-29",
       "startTime": "10:00",
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 4
+      "availability": 0
     },
     {
       "date": "2026-11-29",
@@ -26,7 +18,7 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Frederik Winther Damsgaard",
-      "availability": 5
+      "availability": 1
     },
     {
       "date": "2026-11-29",
@@ -42,7 +34,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Jostein Waagen",
-      "availability": 6
+      "availability": 5
     },
     {
       "date": "2026-11-29",
@@ -50,7 +42,7 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Benjamin Rubinstein",
-      "availability": 28
+      "availability": 25
     },
     {
       "date": "2026-11-29",
@@ -58,7 +50,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 24
+      "availability": 21
     },
     {
       "date": "2026-12-01",
@@ -274,7 +266,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Jostein Waagen",
-      "availability": 26
+      "availability": 24
     },
     {
       "date": "2026-12-12",
@@ -514,7 +506,7 @@
       "endTime": "14:45",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Jostein Waagen",
-      "availability": 28
+      "availability": 26
     },
     {
       "date": "2026-12-25",
