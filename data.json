@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T13:50:38.153Z",
-  "sourceUpdatedAt": "2026-11-28T13:43:43.678Z",
+  "updatedAt": "2026-11-28T21:29:50.306Z",
+  "sourceUpdatedAt": "2026-11-28T21:28:33.992Z",
   "status": "ok",
   "count": 76,
   "items": [
@@ -26,7 +26,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Anne Marie Petersen",
-      "availability": 23
+      "availability": 16
     },
     {
       "date": "2026-11-29",
@@ -50,7 +50,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 21
+      "availability": 13
     },
     {
       "date": "2026-12-01",
@@ -250,7 +250,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Anne Marie Petersen",
-      "availability": 30
+      "availability": 28
     },
     {
       "date": "2026-12-12",
@@ -306,7 +306,7 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Kamille Jacqueline Høgh Sørensen",
-      "availability": 30
+      "availability": 28
     },
     {
       "date": "2026-12-13",
@@ -402,7 +402,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Stine Harboe Petersen - Julegus. Vi guser juleglæden ind med blide juletoner og dejlige juledufte.",
-      "availability": 28
+      "availability": 26
     },
     {
       "date": "2026-12-19",
@@ -498,7 +498,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Kamille Jacqueline Høgh Sørensen",
-      "availability": 19
+      "availability": 18
     },
     {
       "date": "2026-12-24",
