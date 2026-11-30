@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-29T19:28:44.694Z",
-  "sourceUpdatedAt": "2026-11-29T19:28:35.739Z",
+  "updatedAt": "2026-11-30T01:31:40.757Z",
+  "sourceUpdatedAt": "2026-11-30T01:28:37.400Z",
   "status": "ok",
-  "count": 72,
+  "count": 74,
   "items": [
     {
       "date": "2026-12-01",
       "startTime": "18:00",
       "endTime": "19:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
-      "gusmester": "Emma Olsen",
+      "gusmester": "Katelein Tang Züger",
       "availability": 26
     },
     {
@@ -26,7 +26,7 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Kamille Jacqueline Høgh Sørensen - Rolig efterårsvokal",
-      "availability": 15
+      "availability": 13
     },
     {
       "date": "2026-12-03",
@@ -42,7 +42,7 @@
       "endTime": "17:45",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 28
+      "availability": 26
     },
     {
       "date": "2026-12-04",
@@ -74,7 +74,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Toke Emil Vig Juhl",
-      "availability": 25
+      "availability": 21
     },
     {
       "date": "2026-12-05",
@@ -90,7 +90,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Karoline Kobber Kristensen",
-      "availability": 17
+      "availability": 15
     },
     {
       "date": "2026-12-06",
@@ -130,7 +130,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 30
+      "availability": 28
     },
     {
       "date": "2026-12-07",
@@ -579,6 +579,22 @@
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Emma Olsen",
       "availability": 30
+    },
+    {
+      "date": "2026-12-30",
+      "startTime": "10:00",
+      "endTime": "11:15",
+      "product": "Sauna Gus (CALM) - Horizon",
+      "gusmester": "Stine Harboe Petersen",
+      "availability": 28
+    },
+    {
+      "date": "2026-12-30",
+      "startTime": "17:00",
+      "endTime": "18:15",
+      "product": "Sauna Gus (FLOW) - Horizon",
+      "gusmester": "Kamille Jacqueline Høgh Sørensen",
+      "availability": 28
     }
   ]
 }
