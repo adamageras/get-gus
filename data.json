@@ -1,48 +1,16 @@
 {
-  "updatedAt": "2026-12-06T05:38:22.075Z",
-  "sourceUpdatedAt": "2026-12-06T05:28:33.356Z",
+  "updatedAt": "2026-12-06T15:09:23.409Z",
+  "sourceUpdatedAt": "2026-12-06T14:58:32.676Z",
   "status": "ok",
-  "count": 77,
+  "count": 73,
   "items": [
-    {
-      "date": "2026-12-06",
-      "startTime": "10:00",
-      "endTime": "11:15",
-      "product": "Sauna Gus (CALM) - Horizon",
-      "gusmester": "Karoline Kobber Kristensen",
-      "availability": 0
-    },
-    {
-      "date": "2026-12-06",
-      "startTime": "12:00",
-      "endTime": "13:15",
-      "product": "Sauna Gus (FLOW) - Horizon",
-      "gusmester": "Stine Harboe Petersen - Julebangers. Vi fejrer 2. søndag i advent med gus og julehits.",
-      "availability": 0
-    },
-    {
-      "date": "2026-12-06",
-      "startTime": "14:00",
-      "endTime": "15:15",
-      "product": "Sauna Gus (BOOST) - Horizon",
-      "gusmester": "Lise Korsholm",
-      "availability": 21
-    },
-    {
-      "date": "2026-12-06",
-      "startTime": "16:00",
-      "endTime": "17:15",
-      "product": "Sauna Gus (WELCOME) - Horizon",
-      "gusmester": "Magnus Hyldahl Marker",
-      "availability": 2
-    },
     {
       "date": "2026-12-06",
       "startTime": "18:00",
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Anne Marie Petersen",
-      "availability": 20
+      "availability": 1
     },
     {
       "date": "2026-12-06",
@@ -50,7 +18,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 16
+      "availability": 13
     },
     {
       "date": "2026-12-07",
@@ -74,7 +42,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Karoline Kobber Kristensen",
-      "availability": 30
+      "availability": 28
     },
     {
       "date": "2026-12-09",
@@ -114,7 +82,7 @@
       "endTime": "20:15",
       "product": "Sauna Gus (HEAT & BEATS) - Horizon",
       "gusmester": "Frederik Winther Damsgaard",
-      "availability": 28
+      "availability": 25
     },
     {
       "date": "2026-12-12",
@@ -122,7 +90,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Anne Marie Petersen",
-      "availability": 25
+      "availability": 23
     },
     {
       "date": "2026-12-12",
@@ -178,7 +146,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 30
+      "availability": 28
     },
     {
       "date": "2026-12-14",
