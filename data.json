@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T22:25:46.115Z",
-  "sourceUpdatedAt": "2026-12-06T22:13:32.963Z",
+  "updatedAt": "2026-12-07T03:41:56.244Z",
+  "sourceUpdatedAt": "2026-12-07T03:28:39.385Z",
   "status": "ok",
-  "count": 71,
+  "count": 72,
   "items": [
     {
       "date": "2026-12-07",
@@ -474,7 +474,7 @@
       "endTime": "17:45",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 22
+      "availability": 20
     },
     {
       "date": "2027-01-02",
@@ -570,6 +570,14 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Toke Emil Vig Juhl",
+      "availability": 30
+    },
+    {
+      "date": "2027-01-06",
+      "startTime": "18:00",
+      "endTime": "19:15",
+      "product": "Sauna Gus (FLOW) - Horizon",
+      "gusmester": "Katelein Tang Züger",
       "availability": 30
     }
   ]
