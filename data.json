@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T01:22:38.133Z",
-  "sourceUpdatedAt": "2026-12-09T01:13:38.086Z",
+  "updatedAt": "2026-12-09T13:12:06.235Z",
+  "sourceUpdatedAt": "2026-12-09T12:58:54.786Z",
   "status": "ok",
   "count": 72,
   "items": [
@@ -18,7 +18,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Karoline Kobber Kristensen",
-      "availability": 29
+      "availability": 27
     },
     {
       "date": "2026-12-11",
@@ -42,7 +42,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Anne Marie Petersen",
-      "availability": 21
+      "availability": 19
     },
     {
       "date": "2026-12-12",
@@ -50,7 +50,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Jostein Waagen",
-      "availability": 14
+      "availability": 13
     },
     {
       "date": "2026-12-12",
@@ -58,7 +58,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 17
+      "availability": 13
     },
     {
       "date": "2026-12-13",
@@ -194,7 +194,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Caroline Holm Oxfeldt",
-      "availability": 28
+      "availability": 24
     },
     {
       "date": "2026-12-20",
@@ -242,7 +242,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Kamille Jacqueline Høgh Sørensen",
-      "availability": 30
+      "availability": 28
     },
     {
       "date": "2026-12-21",
@@ -426,7 +426,7 @@
       "endTime": "18:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Kamille Jacqueline Høgh Sørensen",
-      "availability": 21
+      "availability": 19
     },
     {
       "date": "2027-01-01",
@@ -434,7 +434,7 @@
       "endTime": "12:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Stine Harboe Petersen - Detox gus. Vi giver året den bedst mulige start.",
-      "availability": 16
+      "availability": 15
     },
     {
       "date": "2027-01-01",
@@ -482,7 +482,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Anne Marie Petersen",
-      "availability": 30
+      "availability": 28
     },
     {
       "date": "2027-01-03",
@@ -534,10 +534,10 @@
     },
     {
       "date": "2027-01-05",
-      "startTime": "20:00",
-      "endTime": "21:15",
+      "startTime": "19:00",
+      "endTime": "20:15",
       "product": "Sauna Gus (CALM) - Horizon",
-      "gusmester": "Toke Emil Vig Juhl",
+      "gusmester": "",
       "availability": 30
     },
     {
@@ -550,10 +550,10 @@
     },
     {
       "date": "2027-01-07",
-      "startTime": "18:00",
-      "endTime": "19:15",
+      "startTime": "17:00",
+      "endTime": "18:15",
       "product": "Sauna Gus (CALM) - Horizon",
-      "gusmester": "Kamille Jacqueline Høgh Sørensen",
+      "gusmester": "",
       "availability": 30
     },
     {
