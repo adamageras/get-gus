@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T15:59:24.519Z",
-  "sourceUpdatedAt": "2026-12-19T15:58:31.909Z",
+  "updatedAt": "2026-12-19T19:41:38.695Z",
+  "sourceUpdatedAt": "2026-12-19T19:28:34.765Z",
   "status": "ok",
   "count": 73,
   "items": [
@@ -10,7 +10,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Jostein Waagen",
-      "availability": 14
+      "availability": 12
     },
     {
       "date": "2026-12-20",
@@ -26,7 +26,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 16
+      "availability": 14
     },
     {
       "date": "2026-12-20",
@@ -34,7 +34,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Frederik Winther Damsgaard",
-      "availability": 14
+      "availability": 11
     },
     {
       "date": "2026-12-20",
