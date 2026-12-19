@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T00:04:18.973Z",
-  "sourceUpdatedAt": "2026-12-18T23:58:32.029Z",
+  "updatedAt": "2026-12-19T05:34:16.228Z",
+  "sourceUpdatedAt": "2026-12-19T05:28:31.512Z",
   "status": "ok",
   "count": 78,
   "items": [
@@ -250,7 +250,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Stine Harboe Petersen",
-      "availability": 25
+      "availability": 23
     },
     {
       "date": "2026-12-30",
