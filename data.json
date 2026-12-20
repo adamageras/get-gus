@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T01:39:17.329Z",
-  "sourceUpdatedAt": "2026-12-20T01:28:32.251Z",
+  "updatedAt": "2026-12-20T07:32:27.438Z",
+  "sourceUpdatedAt": "2026-12-20T07:28:44.710Z",
   "status": "ok",
   "count": 75,
   "items": [
@@ -282,7 +282,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 28
+      "availability": 26
     },
     {
       "date": "2027-01-03",
