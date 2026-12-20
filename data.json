@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T22:44:19.405Z",
-  "sourceUpdatedAt": "2026-12-19T22:43:33.677Z",
+  "updatedAt": "2026-12-20T01:39:17.329Z",
+  "sourceUpdatedAt": "2026-12-20T01:28:32.251Z",
   "status": "ok",
-  "count": 73,
+  "count": 75,
   "items": [
     {
       "date": "2026-12-20",
@@ -586,6 +586,22 @@
       "endTime": "19:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Stine Harboe Petersen",
+      "availability": 30
+    },
+    {
+      "date": "2027-01-19",
+      "startTime": "17:00",
+      "endTime": "18:15",
+      "product": "Sauna Gus (WELCOME) - Horizon",
+      "gusmester": "Gusmester oplyses senere",
+      "availability": 30
+    },
+    {
+      "date": "2027-01-19",
+      "startTime": "19:00",
+      "endTime": "20:15",
+      "product": "Sauna Gus (CALM) - Horizon",
+      "gusmester": "Mads Gøthler",
       "availability": 30
     }
   ]
