@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T06:58:52.860Z",
-  "sourceUpdatedAt": "2026-12-23T06:58:31.489Z",
+  "updatedAt": "2026-12-23T14:43:52.394Z",
+  "sourceUpdatedAt": "2026-12-23T14:43:31.530Z",
   "status": "ok",
-  "count": 71,
+  "count": 70,
   "items": [
     {
       "date": "2026-12-23",
@@ -10,7 +10,7 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Jostein Waagen",
-      "availability": 17
+      "availability": 1
     },
     {
       "date": "2026-12-24",
@@ -34,7 +34,7 @@
       "endTime": "14:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Jostein Waagen",
-      "availability": 15
+      "availability": 13
     },
     {
       "date": "2026-12-25",
@@ -98,7 +98,7 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Caroline Holm Oxfeldt",
-      "availability": 22
+      "availability": 20
     },
     {
       "date": "2026-12-27",
@@ -130,7 +130,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Stine Harboe Petersen",
-      "availability": 28
+      "availability": 25
     },
     {
       "date": "2026-12-29",
@@ -138,7 +138,7 @@
       "endTime": "18:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 14
+      "availability": 10
     },
     {
       "date": "2026-12-30",
@@ -206,14 +206,6 @@
     },
     {
       "date": "2027-01-03",
-      "startTime": "14:00",
-      "endTime": "15:15",
-      "product": "Sauna Gus (BOOST) - Horizon",
-      "gusmester": "Lise Korsholm",
-      "availability": 26
-    },
-    {
-      "date": "2027-01-03",
       "startTime": "16:00",
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
@@ -266,7 +258,7 @@
       "endTime": "18:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "",
-      "availability": 30
+      "availability": 28
     },
     {
       "date": "2027-01-07",
@@ -482,7 +474,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "",
-      "availability": 16
+      "availability": 12
     },
     {
       "date": "2027-01-17",
