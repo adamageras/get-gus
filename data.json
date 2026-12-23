@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T00:58:56.710Z",
-  "sourceUpdatedAt": "2026-12-23T00:58:31.309Z",
+  "updatedAt": "2026-12-23T06:58:52.860Z",
+  "sourceUpdatedAt": "2026-12-23T06:58:31.489Z",
   "status": "ok",
   "count": 71,
   "items": [
@@ -226,7 +226,7 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 30
+      "availability": 29
     },
     {
       "date": "2027-01-03",
