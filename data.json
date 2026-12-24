@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T00:37:36.456Z",
-  "sourceUpdatedAt": "2026-12-24T00:28:39.008Z",
+  "updatedAt": "2026-12-24T06:59:38.846Z",
+  "sourceUpdatedAt": "2026-12-24T06:58:31.501Z",
   "status": "ok",
   "count": 72,
   "items": [
@@ -82,7 +82,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Stine Harboe Petersen",
-      "availability": 16
+      "availability": 14
     },
     {
       "date": "2026-12-27",
