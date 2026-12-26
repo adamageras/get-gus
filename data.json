@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T18:37:00.628Z",
-  "sourceUpdatedAt": "2026-12-26T18:28:34.287Z",
+  "updatedAt": "2026-12-26T22:36:32.729Z",
+  "sourceUpdatedAt": "2026-12-26T22:28:30.280Z",
   "status": "ok",
   "count": 71,
   "items": [
@@ -26,7 +26,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 19
+      "availability": 17
     },
     {
       "date": "2026-12-27",
@@ -34,7 +34,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Stine Harboe Petersen",
-      "availability": 12
+      "availability": 11
     },
     {
       "date": "2026-12-27",
@@ -50,7 +50,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Toke Emil Vig Juhl",
-      "availability": 27
+      "availability": 21
     },
     {
       "date": "2026-12-28",
@@ -66,7 +66,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Stine Harboe Petersen",
-      "availability": 22
+      "availability": 18
     },
     {
       "date": "2026-12-30",
