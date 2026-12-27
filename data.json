@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T22:36:32.729Z",
-  "sourceUpdatedAt": "2026-12-26T22:28:30.280Z",
+  "updatedAt": "2026-12-27T02:12:20.809Z",
+  "sourceUpdatedAt": "2026-12-27T01:58:41.637Z",
   "status": "ok",
-  "count": 71,
+  "count": 72,
   "items": [
     {
       "date": "2026-12-27",
@@ -194,7 +194,7 @@
       "endTime": "20:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "",
-      "availability": 30
+      "availability": 28
     },
     {
       "date": "2027-01-08",
@@ -570,6 +570,14 @@
       "endTime": "19:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Karoline Kobber Kristensen",
+      "availability": 30
+    },
+    {
+      "date": "2027-01-26",
+      "startTime": "19:00",
+      "endTime": "20:15",
+      "product": "Sauna Gus (CALM) - Horizon",
+      "gusmester": "Mads Gøthler",
       "availability": 30
     }
   ]
