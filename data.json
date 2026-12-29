@@ -1,16 +1,89 @@
 {
-  "updatedAt": "2026-12-29T09:50:39.492Z",
-  "sourceUpdatedAt": "2026-12-29T09:44:30.986Z",
+  "updatedAt": "2026-12-29T17:40:55.993Z",
+  "sourceUpdatedAt": "2026-12-29T17:29:32.710Z",
   "status": "ok",
-  "count": 65,
+  "count": 72,
   "items": [
+    {
+      "date": "2026-12-30",
+      "startTime": "10:00",
+      "endTime": "11:15",
+      "product": "Sauna Gus (CALM) - Horizon",
+      "gusmester": "Stine Harboe Petersen",
+      "availability": 0,
+      "productId": 17016
+    },
+    {
+      "date": "2026-12-30",
+      "startTime": "12:00",
+      "endTime": "13:15",
+      "product": "Sauna Gus (FLOW) - Horizon",
+      "gusmester": "Alexander Leo Bidsted-Biles",
+      "availability": 26,
+      "productId": 17018
+    },
+    {
+      "date": "2026-12-30",
+      "startTime": "17:00",
+      "endTime": "18:15",
+      "product": "Sauna Gus (FLOW) - Horizon",
+      "gusmester": "Kamille Jacqueline Høgh Sørensen",
+      "availability": 0,
+      "productId": 17018
+    },
+    {
+      "date": "2026-12-31",
+      "startTime": "09:30",
+      "endTime": "10:45",
+      "product": "New Years Saunagus - Horizon",
+      "gusmester": "Stine Harboe Petersen",
+      "availability": 0,
+      "productId": 22912
+    },
+    {
+      "date": "2026-12-31",
+      "startTime": "11:30",
+      "endTime": "12:45",
+      "product": "New Years Saunagus - Horizon",
+      "gusmester": "Katelein Tang Züger",
+      "availability": 0,
+      "productId": 22912
+    },
+    {
+      "date": "2026-12-31",
+      "startTime": "13:30",
+      "endTime": "14:45",
+      "product": "New Years Saunagus - Horizon",
+      "gusmester": "Jesper Schiøtt",
+      "availability": 0,
+      "productId": 22912
+    },
+    {
+      "date": "2027-01-01",
+      "startTime": "11:00",
+      "endTime": "12:15",
+      "product": "Sauna Gus (CALM) - Horizon",
+      "gusmester": "Stine Harboe Petersen - Detox gus. Vi giver året den bedst mulige start.",
+      "availability": 0,
+      "productId": 17016
+    },
+    {
+      "date": "2027-01-01",
+      "startTime": "16:30",
+      "endTime": "17:45",
+      "product": "Sauna Gus (FLOW) - Horizon",
+      "gusmester": "Emma Olsen",
+      "availability": 0,
+      "productId": 17018
+    },
     {
       "date": "2027-01-02",
       "startTime": "10:00",
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 17
+      "availability": 17,
+      "productId": 17016
     },
     {
       "date": "2027-01-02",
@@ -18,7 +91,8 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 15
+      "availability": 15,
+      "productId": 17018
     },
     {
       "date": "2027-01-02",
@@ -26,7 +100,8 @@
       "endTime": "15:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Caroline Holm Oxfeldt",
-      "availability": 24
+      "availability": 22,
+      "productId": 22752
     },
     {
       "date": "2027-01-02",
@@ -34,7 +109,8 @@
       "endTime": "17:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Toke Emil Vig Juhl",
-      "availability": 14
+      "availability": 14,
+      "productId": 17019
     },
     {
       "date": "2027-01-03",
@@ -42,7 +118,8 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Thomas Frank",
-      "availability": 17
+      "availability": 16,
+      "productId": 17016
     },
     {
       "date": "2027-01-03",
@@ -50,7 +127,8 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Thomas Frank",
-      "availability": 0
+      "availability": 0,
+      "productId": 17018
     },
     {
       "date": "2027-01-03",
@@ -58,7 +136,8 @@
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 21
+      "availability": 19,
+      "productId": 22752
     },
     {
       "date": "2027-01-03",
@@ -66,7 +145,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 22
+      "availability": 19,
+      "productId": 17018
     },
     {
       "date": "2027-01-03",
@@ -74,7 +154,8 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Martin Larsen",
-      "availability": 26
+      "availability": 26,
+      "productId": 17016
     },
     {
       "date": "2027-01-05",
@@ -82,7 +163,8 @@
       "endTime": "18:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 24
+      "availability": 24,
+      "productId": 22752
     },
     {
       "date": "2027-01-05",
@@ -90,7 +172,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "",
-      "availability": 29
+      "availability": 29,
+      "productId": 17016
     },
     {
       "date": "2027-01-06",
@@ -98,7 +181,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 29
+      "availability": 27,
+      "productId": 17018
     },
     {
       "date": "2027-01-07",
@@ -106,7 +190,8 @@
       "endTime": "18:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "",
-      "availability": 26
+      "availability": 26,
+      "productId": 17016
     },
     {
       "date": "2027-01-07",
@@ -114,7 +199,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "",
-      "availability": 28
+      "availability": 28,
+      "productId": 17018
     },
     {
       "date": "2027-01-08",
@@ -122,7 +208,8 @@
       "endTime": "17:45",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 30
+      "availability": 28,
+      "productId": 17019
     },
     {
       "date": "2027-01-08",
@@ -130,7 +217,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (HEAT & BEATS) - Horizon",
       "gusmester": "Frederik Winther Damsgaard",
-      "availability": 29
+      "availability": 29,
+      "productId": 20221
     },
     {
       "date": "2027-01-09",
@@ -138,7 +226,8 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Caroline Holm Oxfeldt",
-      "availability": 28
+      "availability": 28,
+      "productId": 17016
     },
     {
       "date": "2027-01-09",
@@ -146,7 +235,8 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     },
     {
       "date": "2027-01-09",
@@ -154,7 +244,8 @@
       "endTime": "15:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Thomas Frank",
-      "availability": 24
+      "availability": 21,
+      "productId": 22752
     },
     {
       "date": "2027-01-09",
@@ -162,7 +253,8 @@
       "endTime": "17:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "",
-      "availability": 26
+      "availability": 26,
+      "productId": 17019
     },
     {
       "date": "2027-01-10",
@@ -170,7 +262,8 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-10",
@@ -178,15 +271,8 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Caroline Holm Oxfeldt",
-      "availability": 28
-    },
-    {
-      "date": "2027-01-10",
-      "startTime": "14:00",
-      "endTime": "15:15",
-      "product": "Sauna Gus (BOOST) - Horizon",
-      "gusmester": "Gusmester oplyses senere",
-      "availability": 29
+      "availability": 28,
+      "productId": 17018
     },
     {
       "date": "2027-01-10",
@@ -194,7 +280,8 @@
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Toke Emil Vig Juhl",
-      "availability": 30
+      "availability": 30,
+      "productId": 22752
     },
     {
       "date": "2027-01-10",
@@ -202,7 +289,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     },
     {
       "date": "2027-01-10",
@@ -210,7 +298,8 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Martin Larsen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-11",
@@ -218,7 +307,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Tania Biil Petersen",
-      "availability": 26
+      "availability": 26,
+      "productId": 17016
     },
     {
       "date": "2027-01-12",
@@ -226,7 +316,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-13",
@@ -234,7 +325,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     },
     {
       "date": "2027-01-14",
@@ -242,7 +334,8 @@
       "endTime": "18:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 29
+      "availability": 29,
+      "productId": 17016
     },
     {
       "date": "2027-01-14",
@@ -250,7 +343,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     },
     {
       "date": "2027-01-15",
@@ -258,7 +352,8 @@
       "endTime": "17:45",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 28
+      "availability": 28,
+      "productId": 17019
     },
     {
       "date": "2027-01-15",
@@ -266,15 +361,17 @@
       "endTime": "20:15",
       "product": "Sauna Gus (HEAT & BEATS) - Horizon",
       "gusmester": "Toke Emil Vig Juhl",
-      "availability": 27
+      "availability": 27,
+      "productId": 20221
     },
     {
       "date": "2027-01-16",
       "startTime": "10:00",
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
-      "gusmester": "",
-      "availability": 28
+      "gusmester": "Frederik Winther Damsgaard",
+      "availability": 28,
+      "productId": 17016
     },
     {
       "date": "2027-01-16",
@@ -282,7 +379,8 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "",
-      "availability": 28
+      "availability": 28,
+      "productId": 17018
     },
     {
       "date": "2027-01-16",
@@ -290,7 +388,8 @@
       "endTime": "15:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 28
+      "availability": 28,
+      "productId": 22752
     },
     {
       "date": "2027-01-16",
@@ -298,7 +397,8 @@
       "endTime": "17:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Benjamin Rubinstein",
-      "availability": 30
+      "availability": 30,
+      "productId": 17019
     },
     {
       "date": "2027-01-17",
@@ -306,7 +406,8 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "",
-      "availability": 27
+      "availability": 27,
+      "productId": 17016
     },
     {
       "date": "2027-01-17",
@@ -314,7 +415,8 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Stine Harboe Petersen",
-      "availability": 26
+      "availability": 26,
+      "productId": 17018
     },
     {
       "date": "2027-01-17",
@@ -322,15 +424,17 @@
       "endTime": "15:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "",
-      "availability": 12
+      "availability": 8,
+      "productId": 17019
     },
     {
       "date": "2027-01-17",
       "startTime": "16:00",
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
-      "gusmester": "",
-      "availability": 28
+      "gusmester": "Frederik Winther Damsgaard",
+      "availability": 28,
+      "productId": 22752
     },
     {
       "date": "2027-01-17",
@@ -338,7 +442,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     },
     {
       "date": "2027-01-17",
@@ -346,7 +451,8 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-18",
@@ -354,7 +460,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Stine Harboe Petersen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-19",
@@ -362,7 +469,8 @@
       "endTime": "18:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 30
+      "availability": 30,
+      "productId": 22752
     },
     {
       "date": "2027-01-19",
@@ -370,7 +478,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Mads Gøthler",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-20",
@@ -378,7 +487,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Karoline Kobber Kristensen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     },
     {
       "date": "2027-01-21",
@@ -386,7 +496,8 @@
       "endTime": "18:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Anne Marie Petersen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-21",
@@ -394,7 +505,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     },
     {
       "date": "2027-01-22",
@@ -402,7 +514,8 @@
       "endTime": "17:45",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Stine Harboe Petersen",
-      "availability": 28
+      "availability": 28,
+      "productId": 17019
     },
     {
       "date": "2027-01-22",
@@ -410,7 +523,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (HEAT & BEATS) - Horizon",
       "gusmester": "",
-      "availability": 27
+      "availability": 27,
+      "productId": 20221
     },
     {
       "date": "2027-01-23",
@@ -418,7 +532,8 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Anne Marie Petersen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-23",
@@ -426,7 +541,8 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Anne Marie Petersen",
-      "availability": 24
+      "availability": 24,
+      "productId": 17018
     },
     {
       "date": "2027-01-23",
@@ -434,7 +550,8 @@
       "endTime": "15:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "",
-      "availability": 22
+      "availability": 22,
+      "productId": 22752
     },
     {
       "date": "2027-01-24",
@@ -442,7 +559,8 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "",
-      "availability": 28
+      "availability": 28,
+      "productId": 17016
     },
     {
       "date": "2027-01-24",
@@ -450,15 +568,17 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "",
-      "availability": 28
+      "availability": 28,
+      "productId": 17018
     },
     {
       "date": "2027-01-24",
       "startTime": "14:00",
       "endTime": "15:15",
       "product": "Sauna Gus (BOOST) - Horizon",
-      "gusmester": "",
-      "availability": 29
+      "gusmester": "Frederik Winther Damsgaard",
+      "availability": 29,
+      "productId": 17019
     },
     {
       "date": "2027-01-24",
@@ -466,7 +586,8 @@
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 30
+      "availability": 30,
+      "productId": 22752
     },
     {
       "date": "2027-01-24",
@@ -474,7 +595,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     },
     {
       "date": "2027-01-24",
@@ -482,7 +604,8 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Kamille Jacqueline Høgh Sørensen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-25",
@@ -490,7 +613,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Karoline Kobber Kristensen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-26",
@@ -498,7 +622,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Mads Gøthler",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-27",
@@ -506,7 +631,8 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Karoline Kobber Kristensen",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     },
     {
       "date": "2027-01-28",
@@ -514,7 +640,8 @@
       "endTime": "18:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "",
-      "availability": 30
+      "availability": 30,
+      "productId": 17016
     },
     {
       "date": "2027-01-28",
@@ -522,7 +649,8 @@
       "endTime": "20:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "",
-      "availability": 30
+      "availability": 30,
+      "productId": 17018
     }
   ]
 }
