@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T17:40:55.993Z",
-  "sourceUpdatedAt": "2026-12-29T17:29:32.710Z",
+  "updatedAt": "2026-12-29T23:01:17.786Z",
+  "sourceUpdatedAt": "2026-12-29T22:59:33.556Z",
   "status": "ok",
   "count": 72,
   "items": [
@@ -19,7 +19,7 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Alexander Leo Bidsted-Biles",
-      "availability": 26,
+      "availability": 24,
       "productId": 17018
     },
     {
@@ -91,7 +91,7 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 15,
+      "availability": 13,
       "productId": 17018
     },
     {
@@ -109,7 +109,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Toke Emil Vig Juhl",
-      "availability": 14,
+      "availability": 12,
       "productId": 17019
     },
     {
@@ -118,7 +118,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Thomas Frank",
-      "availability": 16,
+      "availability": 13,
       "productId": 17016
     },
     {
@@ -136,7 +136,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 19,
+      "availability": 17,
       "productId": 22752
     },
     {
@@ -145,7 +145,7 @@
       "endTime": "19:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 19,
+      "availability": 15,
       "productId": 17018
     },
     {
@@ -190,7 +190,7 @@
       "endTime": "18:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "",
-      "availability": 26,
+      "availability": 24,
       "productId": 17016
     },
     {
@@ -604,7 +604,7 @@
       "endTime": "21:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Kamille Jacqueline Høgh Sørensen",
-      "availability": 30,
+      "availability": 28,
       "productId": 17016
     },
     {
