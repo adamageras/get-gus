@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T02:22:57.327Z",
-  "sourceUpdatedAt": "2027-01-01T02:14:30.898Z",
+  "updatedAt": "2027-01-01T10:00:16.929Z",
+  "sourceUpdatedAt": "2027-01-01T09:59:31.259Z",
   "status": "ok",
   "count": 76,
   "items": [
@@ -28,7 +28,7 @@
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 5,
+      "availability": 4,
       "productId": 17016
     },
     {
