@@ -1,34 +1,16 @@
 {
-  "updatedAt": "2027-01-01T10:00:16.929Z",
-  "sourceUpdatedAt": "2027-01-01T09:59:31.259Z",
+  "updatedAt": "2027-01-01T18:04:21.643Z",
+  "sourceUpdatedAt": "2027-01-01T17:59:44.828Z",
   "status": "ok",
-  "count": 76,
+  "count": 74,
   "items": [
-    {
-      "date": "2027-01-01",
-      "startTime": "11:00",
-      "endTime": "12:15",
-      "product": "Sauna Gus (CALM) - Horizon",
-      "gusmester": "Stine Harboe Petersen - Detox gus. Vi giver året den bedst mulige start.",
-      "availability": 0,
-      "productId": 17016
-    },
-    {
-      "date": "2027-01-01",
-      "startTime": "16:30",
-      "endTime": "17:45",
-      "product": "Sauna Gus (FLOW) - Horizon",
-      "gusmester": "Emma Olsen",
-      "availability": 0,
-      "productId": 17018
-    },
     {
       "date": "2027-01-02",
       "startTime": "10:00",
       "endTime": "11:15",
       "product": "Sauna Gus (CALM) - Horizon",
       "gusmester": "Lise Korsholm",
-      "availability": 4,
+      "availability": 0,
       "productId": 17016
     },
     {
@@ -37,7 +19,7 @@
       "endTime": "13:15",
       "product": "Sauna Gus (FLOW) - Horizon",
       "gusmester": "Katelein Tang Züger",
-      "availability": 1,
+      "availability": 0,
       "productId": 17018
     },
     {
@@ -46,7 +28,7 @@
       "endTime": "15:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Caroline Holm Oxfeldt",
-      "availability": 11,
+      "availability": 0,
       "productId": 22752
     },
     {
@@ -55,7 +37,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (BOOST) - Horizon",
       "gusmester": "Toke Emil Vig Juhl",
-      "availability": 1,
+      "availability": 0,
       "productId": 17019
     },
     {
@@ -82,7 +64,7 @@
       "endTime": "17:15",
       "product": "Sauna Gus (WELCOME) - Horizon",
       "gusmester": "Emma Olsen",
-      "availability": 12,
+      "availability": 5,
       "productId": 22752
     },
     {
